@@ -19,3 +19,4 @@
 
 ### Miscellaneous
 * slop handling for lvm
+* port to python 3
