@@ -13,10 +13,10 @@
 * resize of LUKS
 
 ### Organization
+* add __all__ to all modules
 * devicelibs library
 * move iscsi, fcoe, zfcp into devicelibs
 * refactor partitioning code to be more useful outside the context of OS installation
 
 ### Miscellaneous
-* slop handling for lvm
 * port to python 3
