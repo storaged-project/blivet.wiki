@@ -5,7 +5,6 @@
 * run tests as part of build
 
 ### New Functionality
-* container member set management
 * snapshot support
 * lvm raid segment types
 * event handling
