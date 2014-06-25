@@ -1,11 +1,9 @@
 ### Testing/Sanity
-* working pylint config
 * improve unit test coverage
 * high-level tests
 * run tests as part of build
 
 ### New Functionality
-* snapshot support
 * lvm raid segment types
 * event handling
 * resize of btrfs
