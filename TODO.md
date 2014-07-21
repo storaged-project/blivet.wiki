@@ -10,6 +10,7 @@
 * resize of LUKS
 
 ### Organization
+* handle missing external utilities cleanly
 * add \_\_all\_\_ to all modules
 * devicelibs library
 * move iscsi, fcoe, zfcp into devicelibs
