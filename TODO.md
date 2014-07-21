@@ -12,7 +12,7 @@
 ### Organization
 * handle missing external utilities cleanly
 * add \_\_all\_\_ to all modules
-* devicelibs library
+* replace devicelibs with libblockdev
 * move iscsi, fcoe, zfcp into devicelibs
 * refactor partitioning code to be more useful outside the context of OS installation
 
