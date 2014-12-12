@@ -4,6 +4,7 @@
 * run tests as part of build
 
 ### New Functionality
+* improve tracking of active mounts
 * lvm raid segment types
 * event handling
 * resize of btrfs
