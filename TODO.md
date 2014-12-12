@@ -4,14 +4,14 @@
 * run tests as part of build
 
 ### New Functionality
-* improve tracking of active mounts
+* improve tracking of active mounts ([Issue#13](https://github.com/dwlehman/blivet/issues/13))
 * lvm raid segment types
-* event handling
+* event handling ([Issue#11](https://github.com/dwlehman/blivet/issues/11))
 * resize of btrfs
 * resize of LUKS
 
 ### Organization
-* handle missing external utilities cleanly
+* handle missing external utilities cleanly ([Issue#12](https://github.com/dwlehman/blivet/issues/12))
 * add \_\_all\_\_ to all modules
 * replace devicelibs with libblockdev
 * move iscsi, fcoe, zfcp into devicelibs
