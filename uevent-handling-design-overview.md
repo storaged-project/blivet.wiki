@@ -13,7 +13,7 @@ Another consequence of blivet's poor integration with udev is that blivet never
 knows for certain when udev has created device nodes for new devices. As a
 result, blivet calls 'udevadm settle' in several key locations to give time for
 udev to process its event queue. Listening for uevents would give blivet
-knowledge ofexactly when the device node for a newly-created device appears.
+knowledge of exactly when the device node for a newly-created device appears.
 
 ## Design Considerations
 
@@ -113,11 +113,10 @@ instances as "event syncs".
 
 1. Before initiating whatever operation will actually create the device, we set
 the event sync's creating flag.
-2. The sequencing of the following two items is not completely predictable
+2. The sequencing of the following two items is not completely predictable (see note below this list)
     * Once control has returned from whatever method or external utility did the
-      creating, we call the event sync's notify method, which is largely a wrapper
-      around the threading.Condition's notify method. This is to notify the event
-      handler that we are ready to walk through post-processing of the operation.
+      creating, we use the event sync to notify the event handler that we are ready
+      for post-processing of the operation.
     * When a uevent is received, we attempt to associate it with an active blivet
       operation. If this succeeds, the event handler calls the event sync's wait
       method, which causes the handler thread to wait until the device thread is
@@ -129,4 +128,5 @@ the event handler that post-processing is complete. (Some device classes may do
 more than just set exists to True.)
 6. The event handler proceeds normally, eg: possibly updating device UUID based on the data that accompanies the uevent.
 
-Due to the fact that the device thread initially holds the global lock, we generally expect to call the event sync's wait method from StorageDevice._postCreate before the uevent is being handled. However, it is possible for the event handler to associate the event with the create operation before control in the device thread reaches StorageDevice._postCreate. The solution to this is to have the event handler do a timeout wait when it associates an event with a device create action to allow the device thread to catch up, if necessary. If the device is not already waiting for notification from the event handler, it will notify the event handler when it becomes ready. Either way, after the timeout the synchronization process will continue under the assumption that both parties are engaged.
+##### On the race to begin synchronization:
+Due to the fact that the device thread initially holds the global lock, we generally expect to call the event sync's wait method from StorageDevice._postCreate before the uevent is being handled. However, it is possible for the event handler to associate the event with the create operation before control in the device thread reaches StorageDevice._postCreate. The solution to this is to have the event handler do a timeout wait when it associates an event with a device create action to allow the device thread to catch up, if necessary. If the device is not already waiting for notification from the event handler, it will notify the event handler when it becomes ready. Either way, after the wait returns the synchronization process will continue under the assumption that both parties are engaged.
