@@ -1,0 +1,10 @@
+- blivet-1.2 (Mar/Apr 2015)
+    - uevent handling ([#11](https://github.com/rhinstaller/blivet/issues/11))
+    - external utility availability awareness ([#12](https://github.com/rhinstaller/blivet/issues/12))
+    - dynamic system mount accounting ([#13](https://github.com/rhinstaller/blivet/issues/13))
+- blivet-1.3 (May/Jun 2015)
+    - cache lv support ([#19](https://github.com/rhinstaller/blivet/issues/19))
+- blivet-2.0 (Jun 2015)
+    - remove DeviceTree methods getDevicesByInstance, getDevicesByType, getDevicesBySerial
+    - remove DeviceTree.findActions (use DeviceTree.actions.find)
+    - remove DeviceTree.processActions (use DeviceTree.actions.process)
