@@ -21,3 +21,7 @@
 
 ### Miscellaneous
 * port to python 3
+
+### dwlehman's wishlist (Things I can never find the time to work on)
+* rewrite partition allocation from scratch
+* implement a coherent error handling and reporting strategy
