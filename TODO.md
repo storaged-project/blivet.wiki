@@ -11,7 +11,10 @@
 * resize of LUKS
 * cache devices (lvm, bcache) ([Issue#19](https://github.com/dwlehman/blivet/issues/19))
 * lvm thin pool metadata lvs ([Issue#18](https://github.com/dwlehman/blivet/issues/18))
+* ssd-aware automatic partitioning and devicefactory
 * d-bus API
+* partitioned md (not fwraid)
+* transient swap on luks (via crypttab's swap option)
 
 ### Organization
 * handle missing external utilities cleanly ([Issue#12](https://github.com/dwlehman/blivet/issues/12))
@@ -22,6 +25,6 @@
 ### Miscellaneous
 * port to python 3
 
-### dwlehman's wishlist (I can never find the time to work on...)
+### dwlehman's wishlist
 * rewrite partition allocation from scratch
 * implement a coherent error handling and reporting strategy
