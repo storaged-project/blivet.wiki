@@ -27,4 +27,5 @@
 
 ### dwlehman's wishlist
 * rewrite partition allocation from scratch
+* finer-grained action dependencies
 * implement a coherent error handling and reporting strategy
