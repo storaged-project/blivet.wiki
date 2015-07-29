@@ -12,17 +12,15 @@
 * lvm thin pool metadata lvs ([Issue#18](https://github.com/rhinstaller/blivet/issues/18))
 * ssd-aware automatic partitioning and devicefactory ([Issue#55](https://github.com/rhinstaller/blivet/issues/55))
 * d-bus API
-* partitioned md (not fwraid)
 * transient swap on luks (via crypttab's swap option)
 
 ### Organization
-* handle missing external utilities cleanly ([Issue#12](https://github.com/rhinstaller/blivet/issues/12))
 * add \_\_all\_\_ to all modules
 * move iscsi, fcoe, zfcp into devicelibs
 * refactor partitioning code to be more useful outside the context of OS installation
 
 ### Miscellaneous
-* port to python 3
+* move docs to blivet website
 
 ### dwlehman's wishlist
 * rewrite partition allocation from scratch
