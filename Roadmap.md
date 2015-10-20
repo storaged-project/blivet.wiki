@@ -1,11 +1,12 @@
-- blivet-1.2 (Mar/Apr 2015)
-    - external utility availability awareness ([#12](https://github.com/rhinstaller/blivet/issues/12))
-    - dynamic system mount accounting ([#13](https://github.com/rhinstaller/blivet/issues/13))
-- blivet-1.3 (Apr/May 2015)
-    - uevent handling ([#11](https://github.com/rhinstaller/blivet/issues/11))    
-- blivet-1.4 (May/Jun 2015)
-    - cache lv support ([#19](https://github.com/rhinstaller/blivet/issues/19))
-- blivet-2.0 (Jun 2015)
+- blivet-2.0 (Jan 2016)
+    - drop python2 compatibility
     - remove DeviceTree methods getDevicesByInstance, getDevicesByType, getDevicesBySerial
     - remove DeviceTree.findActions (use DeviceTree.actions.find)
     - remove DeviceTree.processActions (use DeviceTree.actions.process)
+    - rewritten Populator class
+    - remove blivet.size.Size and use libbytesize instead
+    - uevent handling ([#11](https://github.com/rhinstaller/blivet/issues/11))
+
+- blivet-3.0 (Jul 2016)
+    - D-BUS API
+    - rewritten partition allocator
