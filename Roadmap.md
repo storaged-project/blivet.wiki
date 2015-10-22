@@ -1,12 +1,16 @@
 - blivet-2.0 (Jan 2016)
-    - drop python2 compatibility
+    - pep8 compliance
+    - drop python2 compatibility guarantee
     - remove DeviceTree methods getDevicesByInstance, getDevicesByType, getDevicesBySerial
     - remove DeviceTree.findActions (use DeviceTree.actions.find)
     - remove DeviceTree.processActions (use DeviceTree.actions.process)
     - rewritten Populator class
     - remove blivet.size.Size and use libbytesize instead
-    - uevent handling ([#11](https://github.com/rhinstaller/blivet/issues/11))
+    - thread safety
+    - handling of expected/outside (u)events
+    - lvm raid support
 
 - blivet-3.0 (Jul 2016)
     - D-BUS API
+    - finer-grained synchronization of blivet operations with udev
     - rewritten partition allocator
