@@ -4,10 +4,7 @@
 * run tests as part of build
 
 ### New Functionality
-* lvm raid segment types
-* event handling ([Issue#11](https://github.com/rhinstaller/blivet/issues/11))
 * resize of btrfs
-* resize of LUKS ([Issue#56](https://github.com/rhinstaller/blivet/issues/56))
 * lvm thin pool metadata lvs ([Issue#18](https://github.com/rhinstaller/blivet/issues/18))
 * ssd-aware automatic partitioning and devicefactory ([Issue#55](https://github.com/rhinstaller/blivet/issues/55))
 * d-bus API
@@ -24,4 +21,3 @@
 * rewrite partition allocation from scratch
 * finer-grained action dependencies
 * implement a coherent error handling and reporting strategy
-* add list of children to `Device`
