@@ -79,7 +79,7 @@ Stop and check the `clog` file and the output of `git diff`. Does everything loo
 
 Commit the changes: `git commit -a -F clog`.
 
-Now is a good time to do a test build: `fedpkg mock-build`.
+Now is a good time to do a test build: `fedpkg mockbuild`.
 
 Assuming the mock build was successful, push the changes: `git push`.
 
