@@ -56,6 +56,8 @@ If necessary, clone the python-blivet repo (`fedpkg clone python-blivet`).
 
 Change the the python-blivet clone directory (`cd python-blivet`).
 
+Make sure to pull latest changes using `git pull`.
+
 If necessary, switch to the appropriate branch (`fedpkg switch-branch master`).
 
 ### Prepare for the Build
