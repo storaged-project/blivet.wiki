@@ -44,6 +44,13 @@ Push the new release and tags to the upstream remote (`git push && git push --ta
 ### Publishing the Release on GitHub
 After pushing the tags to GitHub go to the [Releases](https://github.com/storaged-project/blivet/releases) page and create a new release from the pushed tag by selecting the appropriate tag (eg: `blivet-3.2.2`) and selecting *Edit tag* in the UI. Change the release title to something like `blivet 3.2.2`, fill in the description and attach source tarballs generated with `make release`.
 
+### Updating documentation
+Generate documentation for the new release
+```
+make -C doc html
+```
+Copy the documentation from `doc/_build/html` to a temporary directory, switch to the `gh-pages`, copy the documentation back and commit and push the changes.
+
 ## Fedora Build Procedure
 ### Set up dist-git
 If necessary, install the fedpkg package (`dnf install fedpkg`).
