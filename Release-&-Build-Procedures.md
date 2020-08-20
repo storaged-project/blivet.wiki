@@ -97,3 +97,12 @@ This is necessary for all currently released stable versions of Fedora and for d
 ### Repeat the Build
 
 Repeat the build for all currently supported versions of Fedora with same Blivet minor release. Eg. when doing new 3.2.2 release, do the build for all versions of Fedora with 3.2.1. You can use [Fedora Packages](https://apps.fedoraproject.org/packages/python-blivet) application to check which version of blivet is in each supported Fedora release.
+
+## PyPI Build Procedure
+Prepare archive for PyPI: `python3 setup.py sdist bdist_wheel`
+
+Check the archive: `twine check dist/*`
+
+Upload to Test PyPI (optional): `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
+
+Upload to PyPI: `twine upload dist/*`
