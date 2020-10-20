@@ -15,7 +15,7 @@ $ git reset --hard origin/3.2-devel
 $ git checkout master
 $ git reset --hard origin/master
 
-$ ./scrips/git-multi-merge origin 3.1-devel 3.2-devel master
+$ ./scripts/git-multi-merge origin 3.1-devel 3.2-devel master
 ```
 
 NOTE: It's best to merge from the remote tracking branch to avoid merging the wrong version of the branch, eg: `git merge --no-ff origin/3.0-devel`. We don't do that in the above example after the first merge because having done the hard reset in the previous step assures that each local branch matches its remote tracking branch.
