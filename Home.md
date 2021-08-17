@@ -1,7 +1,5 @@
 Welcome to the blivet wiki!
 
-You can read the documentation [here](http://rhinstaller.github.io/blivet/docs/).
+You can read the API documentation [here](http://storaged.org/blivet/).
 
-The release notes can be found [here](https://github.com/rhinstaller/blivet/blob/master/release_notes.rst)
-
-There's still more information [here](http://rhinstaller.github.io/blivet).
+The release notes can be found [here](https://github.com/storaged-project/blivet/blob/3.4-release/release_notes.rst)
